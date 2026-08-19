@@ -50,7 +50,7 @@
           <textarea id="notes" placeholder="Veg/non-veg, allergens, etc."></textarea>
         </label>
         <button type="submit">Post Surplus Food</button>
-        <p id="form-message" class="message"></p>
+        <p id="form-message" class="message" aria-live="polite"></p>
       </form>
     </section>
 
@@ -59,7 +59,7 @@
         <h2>Available Food Near You</h2>
         <button id="refresh-btn" title="Refresh list">⟳ Refresh</button>
       </div>
-      <div id="food-list" class="food-list">
+      <div id="food-list" class="food-list" aria-live="polite">
         <p class="loading">Loading listings...</p>
       </div>
     </section>
