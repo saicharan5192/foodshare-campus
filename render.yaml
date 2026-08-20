@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: foodshare-campus
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    autoDeploy: true
+    branch: main
